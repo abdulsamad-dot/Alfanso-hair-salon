@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALFANSO HAIR SALON AND SKIN CARE.</title>
+</head>
+<style>
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .header123
+    {
+        color: rgb(11, 11, 11);
+        font-size: 30px;
+        font-weight: bold;
+        
+        width: 97%;
+        height: 300px;
+        margin-top: 5px;
+        margin-left: 15px;
+        margin-right: 15px;
+
+    }  
+    .a1
+    {
+        color: black;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .table23:hover
+    {
+         color: #100e0e;
+      background: rgb(255, 255, 255);
+      box-shadow: 0 0 10px rgb(236, 236, 236), 0 0 20px rgb(225, 220, 220), 0 0 30px rgb(195, 198, 198);
+      transform: scale(1);  
+      transition: 1s;
+    }
+    .foot1
+    {
+        color: aliceblue;
+        background-color: black;
+        margin-bottom: 50px;
+
+    }
+    .a4
+    {
+        color: #034d68;
+        cursor: pointer;
+        
+    }
+    .a4:hover
+    {
+        color:   cadetblue;
+        background-color:  chartreuse;
+    }
+    .a44
+    {
+        color: #A9A9A9;
+        background-color: rgb(57, 127, 176);
+        font-size: 20px;
+        
+    }
+    
+    .aboutus1
+    {
+        color: white;
+        background-color: #100e0e;
+        line-height: 35px;
+        padding: 60px 20px;
+      text-align: center;
+    }
+    .sam
+    {
+       font-size: 25px;
+       cursor: pointer;
+    }
+    header {
+      height: 100vh;
+      background: url("https://images.pexels.com/photos/3992872/pexels-photo-3992872.jpeg") no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+
+        header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header .content {
+      position: relative;
+      z-index: 1;
+    }
+
+    header img.logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    .gallery
+    {
+      background: #111;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+   .gallery a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .gallery a:hover {
+      color: #ffcc00;
+    }
+    .information
+    {
+        line-height: 35px;
+        padding: 20px;
+        margin-top: 60px;
+    }
+    .staff {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .staff div {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .staff div h3 {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #222;
+    }
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .servic
+    {
+      text-align: center;
+      line-height: 25px;
+      margin-top: 20px;
+    }
+    .servic:hover
+    {
+      color: #2d555e;
+      cursor: pointer;
+    }
+    .review-box {
+      width: 500px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .review-box h2 {
+      margin-bottom: 15px;
+    }
+    .stars {
+      display: flex;
+      gap: 5px;
+      font-size: 22px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+    .star {
+      color: #ccc;
+    }
+    .star.selected {
+      color: gold;
+    }
+    textarea {
+      width: 100%;
+      height: 80px;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      resize: none;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 10px;
+      background: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button:hover {
+      background: #218838;
+    }
+    .reviews {
+      margin-top: 20px;
+    }
+    .review {
+      background: #f1f1f1;
+      padding: 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .review-stars {
+      color: gold;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+</style>
+<body>
+    <header>
+    <div class="content">      
+      <h1>ALFANSO HAIR SALON & SKIN CARE</h1>
+      <p>Owned by <strong>ABDUL HAFEEZ</strong></p>
+      <p><strong> General Scretary </strong> of<strong> All Pakistan Sulemani Welfare Federation </strong>of<strong> Division Narowal.</strong></p>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="gallery">
+    <a href="#staff">Our Staff</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#address">Address</a>
+  </nav>
+
+            <section id="staff">
+    <h2>Meet Our Staff</h2>
+    <div class="staff">
+      <div>
+        <h3>Iftikhar Bhatti</h3>
+        <p>Senior Hair Stylist</p>
+      </div>
+      <div>
+        <h3>Abdul Ghafaar</h3>
+        <p>Professional</p>
+      </div>
+      <div>
+        <h3>Naeem Ullah</h3>
+        <p>Beard & Grooming Specialist</p>
+      </div>
+      <div>
+        <h3>Hussnain</h3>
+        <p>Hair Coloring & Styling Specialist</p>
+      </div>
+      <div>
+        <h3>Bilal</h3>
+        <p>Student</p>
+      </div>
+      
+    </div>
+  </section>
+    <nav class="servi">
+            <h1 align="center">Our Services.</h1>
+            <table align="center" width="100%"  class="servic">
+                <tr>
+                    <th>
+                         Hair Cutting
+                    </th>
+                   <th>
+                         Beard cutting
+                    </th>
+                    <th>
+                        Hair Styling</a>
+                    </th>
+                    <th>
+                        Facial
+                    </th>
+                </tr>
+                <tr>
+                   <th>
+                        Skin Polish
+                    </th>
+                   <th>
+                       Hair keratin
+                    </th>
+                    <th>
+                         Rebounding
+                    </th>
+                    <th>
+                        Hair Colouring
+                    </th>
+                </tr>
+                <tr>
+                     <th>
+                         Groom Services
+                    </th>
+                   <th>
+                        Threading
+                    </th>
+                    <th>
+                        Waxing
+                    </th>
+                    <th>
+                         Beard Styling
+                    </th>
+                </tr>
+                <tr>
+                     <th>
+                         Head Massage
+                    </th>
+                   <th>
+                        Shoulder Massage
+                    </th>
+                    <th>
+                        Neck Massage
+                    </th>
+                    <th>
+                         Nail Clipping
+                    </th>
+                </tr>
+                <tr>
+                   <th>
+                        Ladies Hair Cutting
+                    </th>
+                    <th>
+                         Ladies Hair Styling
+                    </th>
+                </tr>
+            </table>
+    </nav>
+    <div class="information">
+         <h1> 🎯 Our Aims:</h1>
+        <h4> 
+            1:Customer Satisfaction – To provide high-quality grooming services that make every customer feel confident and satisfied.<br>
+
+2:Professional Grooming – To offer expert haircuts, beard trims, and styling tailored to each client’s needs.<br>
+
+3:Hygiene & Safety – To maintain the highest standards of cleanliness and follow all hygiene precautions for a safe environment.<br>
+
+4:Trendy & Modern Styles – To stay updated with the latest hair and beard fashion trends.<br>
+
+5:Community Engagement – To create a friendly, welcoming space where people feel comfortable and valued.<br>
+
+6:Affordability & Value – To provide top-notch services at fair and competitive prices.<br>
+
+7:Consistency – To ensure every customer receives the same level of care and attention each time they visit.<br>
+
+8:Skill Growth – To continuously improve barbering techniques through training and learning.<br>
+
+9:Relaxing Experience – To offer more than a haircut — a refreshing and relaxing experience.<br>
+
+10:Customer Loyalty – To build strong, long-term relationships with clients through trust and quality service.</h4>
+    </div>
+   <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>For appointments and inquiries:</p>
+    <p>📞 Call: <a href="tel:03003459379">03003459379</a></p>
+    <p>💬 WhatsApp: <a href="https://wa.me/923003459379" target="_blank">Message on WhatsApp</a></p>
+    <p>Timing 10AM-10PM</p>
+  </section>
+
+    <div class="aboutus1">
+    <h1>Our Safety Tips:</h1>
+        <h4>1: Manage health and safety in the salon .<br>
+
+2:Have a health and safety policy, which must be in written form .<br>
+
+3:Advise, consult, train and inform any staff on health and safety.<br>
+
+4:Provide appropriate welfare facilities (eg, toilet, washing facilities, drinking water etc)<br>
+
+5:Ensure the working environment is safe and healthy <br>
+
+6:Ensure you have a first aid kit, Sharps box for used razor blades and sterilising equipment.<br>
+
+7:Display the Health and Safety poster.<br>
+
+8:Ensure everyone is aware of the fire procedures.<br>
+
+9:Ensure you have suitable insurance cover .<br>
+
+
+
+<th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Keep up to date with any changes to the law.</th></h4>
+        </div>
+         <section id="about">
+    <h2>About Us</h2>
+    <p>
+      At <strong>ALFANSO HAIR SALON & SKIN CARE</strong>, we provide premium grooming, styling,
+      and skincare services with expert staff. We believe in excellence and making you look your best.
+    </p>
+  </section>
+  <section id="address">
+    <h2>Address</h2>
+    <p>
+       <strong>(New Branch) At College Road </strong>near <strong> Safeena Hospital</strong> opposite to <strong>Metrohabib Bank Narowal</strong>.<br>
+      <strong> (Old Branch) Old Katchery Road Narowal</strong> near <strong> Madina Masjid</strong> opposite to <strong>Markazi Bachat Bank </strong> next to <strong>RFC.</strong>
+    </p>
+  </section>
+    <!-- Reviews Section -->
+  <section id="reviews" style="text-align:center; margin:40px 0;">
+    <h1><strong>Leave a Review</strong> (About our service)</h1>
+
+    <!-- Star Rating -->
+    <div class="stars" id="starRating">
+      <span class="star" data-value="1">&#9733;</span>
+      <span class="star" data-value="2">&#9733;</span>
+      <span class="star" data-value="3">&#9733;</span>
+      <span class="star" data-value="4">&#9733;</span>
+      <span class="star" data-value="5">&#9733;</span>
+    </div>
+
+    <!-- Review Text -->
+    <textarea id="reviewInput" placeholder="Write your review..."></textarea>
+    <br>
+    <button type="button" onclick="addReview()">Submit Review</button>
+
+    <!-- Reviews -->
+    <div class="reviews" id="reviewSection"></div>
+  </section>
+
+  <!-- ✅ All your JavaScript goes here -->
+  <script>
+    let selectedRating = 0;
+    let reviewGiven = false; // Track if review submitted
+
+    // Handle star click
+    const stars = document.querySelectorAll(".star");
+    stars.forEach(star => {
+      star.addEventListener("click", () => {
+        selectedRating = star.getAttribute("data-value");
+        updateStars(selectedRating);
+      });
+    });
+
+    function updateStars(rating) {
+      stars.forEach(star => {
+        star.classList.remove("selected");
+        if (star.getAttribute("data-value") <= rating) {
+          star.classList.add("selected");
+        }
+      });
+    }
+
+    // Add review
+    function addReview() {
+      let reviewInput = document.getElementById("reviewInput");
+      let reviewText = reviewInput.value.trim();
+
+      if (selectedRating === 0) {
+        alert("Please select a star rating!");
+        return;
+      }
+      if (reviewText === "") {
+        alert("Please write a review!");
+        return;
+      }
+
+      let reviewSection = document.getElementById("reviewSection");
+
+      let newReview = document.createElement("div");
+      newReview.classList.add("review");
+
+      let starsDiv = document.createElement("div");
+      starsDiv.classList.add("review-stars");
+      starsDiv.innerHTML = "★".repeat(selectedRating) + "☆".repeat(5 - selectedRating);
+
+      let reviewContent = document.createElement("p");
+      reviewContent.textContent = reviewText;
+
+      newReview.appendChild(starsDiv);
+      newReview.appendChild(reviewContent);
+      reviewSection.prepend(newReview);
+
+      reviewInput.value = "";
+      selectedRating = 0;
+      updateStars(0);
+
+      reviewGiven = true; // ✅ Mark review submitted
+    }
+
+    // Warn user before leaving if no review given
+    window.addEventListener("beforeunload", function (e) {
+      if (!reviewGiven) {
+        e.preventDefault();
+        e.returnValue = "⚠️ Please leave a review before leaving this page.";
+      }
+    });
+  </script>
+</body>
+</html>
+
+</script>
+  </form>
+        <footer>&copy; 2025 ALFANSO HAIR SALON & SKIN CARE. All rights reserved.<br>
+                     Powered by SKILLX.
+                </td>
+            </tr>
+        </footer>
+
+
+</body>
+</html>
